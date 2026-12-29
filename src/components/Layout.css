@@ -1,0 +1,210 @@
+
+/* ================================
+   Developer credit
+   ================================ */
+.developer-credit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 18px 0 22px;
+  margin-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 13px;
+  text-align: center;
+}
+
+.developer-credit a {
+  color: #D4AF6A;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.developer-credit a:hover {
+  color: #fff;
+}
+
+.developer-separator {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.footer-address .footer-contact {
+  align-items: flex-start;
+}
+
+.footer-address .footer-contact svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+@media (max-width: 600px) {
+  .developer-credit {
+    gap: 6px;
+    padding: 16px 12px 20px;
+    font-size: 12px;
+  }
+
+  .developer-separator {
+    display: none;
+  }
+
+  .developer-credit a:last-child {
+    flex-basis: 100%;
+  }
+}
+
+/* ================================
+   Brand logo (Header + Footer)
+   ================================ */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  text-decoration: none;
+  height: 48px;
+  overflow: hidden;
+}
+
+.brand .brand-logo,
+.brand-logo {
+  display: block !important;
+  width: auto !important;
+  height: 48px !important;
+  max-width: 140px !important;
+  max-height: 48px !important;
+  object-fit: contain !important;
+  object-position: left center !important;
+  background: transparent !important;
+}
+
+/* Footer logo */
+.brand-light .brand-logo {
+  height: 46px !important;
+  max-height: 46px !important;
+}
+
+/* Mobile logo */
+@media (max-width: 600px) {
+  .brand {
+    height: 40px;
+  }
+
+  .brand .brand-logo,
+  .brand-logo {
+    height: 40px !important;
+    max-height: 40px !important;
+    max-width: 120px !important;
+  }
+
+  .brand-light .brand-logo {
+    height: 38px !important;
+    max-height: 38px !important;
+  }
+}
+
+/* ================================
+   Header / Navbar
+   ================================ */
+.header,
+.site-header,
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 72px;
+  background: #ffffff;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.header .container,
+.site-header .container,
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ================================
+   Hero section — clears fixed header
+   ================================ */
+.hero {
+  position: relative;
+  padding-top: 72px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 660px;
+  padding: 48px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1,
+.hero-title {
+  font-size: clamp(2.1rem, 4.2vw, 3.4rem);
+  line-height: 1.12;
+  font-weight: 800;
+  color: #ffffff;
+  overflow: visible;
+  margin-bottom: 20px;
+  max-width: 640px;
+}
+
+.hero h1 .accent,
+.hero-title .accent,
+.hero h1 span.highlight {
+  color: #D4AF6A;
+  display: block;
+}
+
+.hero p,
+.hero-description {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1rem;
+  line-height: 1.65;
+  max-width: 560px;
+  margin-bottom: 28px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .header,
+  .site-header,
+  .navbar {
+    height: 64px;
+  }
+
+  .hero {
+    padding-top: 64px;
+  }
+
+  .hero-content {
+    padding: 32px 0;
+  }
+
+  .hero h1,
+  .hero-title {
+    font-size: clamp(1.75rem, 7vw, 2.4rem);
+  }
+}

@@ -1,0 +1,1224 @@
+
+/* ==========================================
+   FINGROW FINANCIAL SOLUTIONS
+   PREMIUM FULL BACKGROUND HERO
+========================================== */
+
+.home-hero {
+  position: relative;
+  width: 100%;
+  min-height: 760px;
+  height: calc(100vh - 75px);
+  max-height: 900px;
+
+  display: flex;
+  align-items: center;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  background: #102C46;
+}
+
+/* ==========================================
+   BACKGROUND IMAGE
+========================================== */
+
+.home-hero-background {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+
+.home-hero-background img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center center;
+
+  animation: heroImageZoom 18s ease-in-out infinite alternate;
+}
+
+@keyframes heroImageZoom {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.07);
+  }
+}
+
+/* ==========================================
+   DARK NAVY OVERLAY
+========================================== */
+
+.home-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(10, 31, 49, 0.96) 0%,
+      rgba(16, 44, 70, 0.90) 35%,
+      rgba(16, 44, 70, 0.66) 62%,
+      rgba(16, 44, 70, 0.18) 100%
+    );
+}
+
+/* ==========================================
+   HERO CONTENT
+========================================== */
+
+.home-hero-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+
+  padding-top: 85px;
+  padding-bottom: 100px;
+}
+
+.home-hero-copy {
+  max-width: 760px;
+}
+
+/* ==========================================
+   MAIN HEADING
+========================================== */
+
+.home-hero-copy h1 {
+  max-width: 730px;
+
+  margin-top: 25px;
+  margin-bottom: 12px;
+
+  color: #FFFFFF;
+
+  font-family: 'Manrope', sans-serif;
+
+  font-size: clamp(38px, 5vw, 66px);
+  font-weight: 750;
+
+  line-height: 1.18;
+  letter-spacing: -2px;
+}
+
+/* ==========================================
+   AUTOMATIC ROTATING LOAN TEXT
+========================================== */
+
+.rotating-text-window {
+  height: 76px;
+
+  overflow: hidden;
+  position: relative;
+
+  margin-top: 8px;
+  margin-bottom: 18px;
+}
+
+.rotating-text-list {
+  display: flex;
+  flex-direction: column;
+
+  animation: rotateFinancialServices 27s steps(9) infinite;
+}
+
+.rotating-text-item {
+  height: 76px;
+  min-height: 76px;
+
+  display: flex;
+  align-items: center;
+
+  color: #D4AF6A;
+
+  font-family: 'Manrope', sans-serif;
+
+  font-size: clamp(34px, 4.4vw, 55px);
+  font-weight: 800;
+
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+
+  white-space: nowrap;
+}
+
+/* 8 loan categories + repeated first category */
+
+@keyframes rotateFinancialServices {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(-684px);
+  }
+}
+
+/* ==========================================
+   DESCRIPTION
+========================================== */
+
+.home-hero-description {
+  max-width: 620px;
+
+  margin-bottom: 32px;
+
+  color: rgba(255, 255, 255, 0.86);
+
+  font-family: 'Inter', sans-serif;
+
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+/* ==========================================
+   HERO BUTTONS
+========================================== */
+
+.home-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 16px;
+}
+
+/* ==========================================
+   TRUST INDICATORS
+========================================== */
+
+.home-hero-trust {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 25px;
+
+  margin-top: 38px;
+}
+
+.home-hero-trust span {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  color: #FFFFFF;
+
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.home-hero-trust svg {
+  flex-shrink: 0;
+  color: #D4AF6A;
+}
+
+/* ==========================================
+   BOTTOM TEXT
+========================================== */
+
+.home-hero-bottom {
+  position: absolute;
+  bottom: 25px;
+
+  left: 0;
+  right: 0;
+
+  z-index: 2;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 5%;
+
+  color: rgba(255, 255, 255, 0.78);
+
+  font-family: 'Inter', sans-serif;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  letter-spacing: 2px;
+}
+
+.home-hero-bottom span:last-child {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1024px) {
+
+  .home-hero {
+    min-height: 720px;
+  }
+
+  .home-hero-copy {
+    max-width: 680px;
+  }
+
+  .home-hero-copy h1 {
+    font-size: 53px;
+  }
+
+  .home-hero-overlay {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(10, 31, 49, 0.95),
+        rgba(16, 44, 70, 0.82) 65%,
+        rgba(16, 44, 70, 0.48)
+      );
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .home-hero {
+    min-height: 730px;
+    height: auto;
+    max-height: none;
+  }
+
+  .home-hero-background img {
+    object-position: 62% center;
+  }
+
+  .home-hero-overlay {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(10, 31, 49, 0.94) 0%,
+        rgba(16, 44, 70, 0.82) 100%
+      );
+  }
+
+  .home-hero-content {
+    padding-top: 100px;
+    padding-bottom: 125px;
+  }
+
+  .home-hero-copy {
+    max-width: 100%;
+  }
+
+  .home-hero-copy h1 {
+    font-size: clamp(36px, 8vw, 48px);
+
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+  }
+
+  .rotating-text-window {
+    height: 60px;
+    margin-top: 8px;
+    margin-bottom: 18px;
+  }
+
+  .rotating-text-list {
+    animation: rotateFinancialServicesMobile 27s steps(9) infinite;
+  }
+
+  .rotating-text-item {
+    height: 60px;
+    min-height: 60px;
+
+    font-size: clamp(28px, 7vw, 39px);
+
+    letter-spacing: -1px;
+  }
+
+  @keyframes rotateFinancialServicesMobile {
+    from {
+      transform: translateY(0);
+    }
+
+    to {
+      transform: translateY(-540px);
+    }
+  }
+
+  .home-hero-description {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .home-hero-actions {
+    gap: 12px;
+  }
+
+  .home-hero-trust {
+    gap: 15px;
+    margin-top: 30px;
+  }
+
+  .home-hero-trust span {
+    font-size: 11px;
+  }
+
+  .home-hero-bottom {
+    bottom: 20px;
+
+    padding: 0 20px;
+
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 420px) {
+
+  .home-hero {
+    min-height: 700px;
+  }
+
+  .home-hero-content {
+    padding-top: 90px;
+  }
+
+  .home-hero-copy h1 {
+    font-size: 35px;
+  }
+
+  .rotating-text-item {
+    font-size: 29px;
+  }
+
+  .home-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .home-hero-actions > * {
+    width: 100%;
+  }
+
+  .home-hero-trust {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .home-hero-bottom span:last-child {
+    display: none;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .home-hero-background img {
+    animation: none;
+  }
+
+  .rotating-text-list {
+    animation: none;
+  }
+
+}
+
+
+/* ==========================================
+   TYPEWRITER FINANCIAL SERVICES
+========================================== */
+
+.typing-text-wrapper {
+  display: flex;
+  align-items: center;
+
+  min-height: 76px;
+  margin-top: 8px;
+  margin-bottom: 18px;
+
+  overflow: hidden;
+}
+
+.typing-text {
+  color: #D4AF6A;
+
+  font-family: 'Manrope', sans-serif;
+
+  font-size: clamp(34px, 4.4vw, 55px);
+  font-weight: 800;
+
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+
+  white-space: nowrap;
+}
+
+/* Typing cursor */
+
+.typing-cursor {
+  display: inline-block;
+
+  margin-left: 5px;
+
+  color: #D4AF6A;
+
+  font-size: clamp(34px, 4.4vw, 55px);
+  font-weight: 400;
+
+  animation: cursorBlink 0.75s step-end infinite;
+}
+
+@keyframes cursorBlink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* ==========================================
+   HERO BACKGROUND IMAGE
+========================================== */
+
+.home-hero-background {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+
+  overflow: hidden;
+}
+
+.home-hero-background img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  animation: heroImageZoom 18s ease-in-out infinite alternate;
+}
+
+@keyframes heroImageZoom {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.06);
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .typing-text-wrapper {
+    min-height: 60px;
+    margin-top: 8px;
+    margin-bottom: 18px;
+  }
+
+  .typing-text {
+    font-size: clamp(28px, 7vw, 39px);
+    letter-spacing: -1px;
+  }
+
+  .typing-cursor {
+    font-size: clamp(28px, 7vw, 39px);
+  }
+
+}
+
+@media (max-width: 420px) {
+
+  .typing-text-wrapper {
+    min-height: 52px;
+  }
+
+  .typing-text {
+    font-size: 29px;
+  }
+
+  .typing-cursor {
+    font-size: 29px;
+  }
+
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .home-hero-background img {
+    animation: none;
+  }
+
+  .typing-cursor {
+    animation: none;
+  }
+
+}
+
+
+/* ==========================================
+   FINANCIAL INTRO SECTION
+========================================== */
+
+.financial-intro {
+  position: relative;
+  padding: 115px 0;
+  background: #F4F7F6;
+  overflow: hidden;
+}
+
+.financial-intro-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 85px;
+}
+
+/* LEFT CONTENT */
+
+.financial-intro-content {
+  max-width: 610px;
+}
+
+.financial-intro-content h2 {
+  margin-top: 22px;
+  margin-bottom: 22px;
+
+  color: #102C46;
+
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(34px, 4vw, 49px);
+  font-weight: 750;
+
+  line-height: 1.2;
+  letter-spacing: -1.6px;
+}
+
+.financial-intro-content h2 span {
+  color: #087F5B;
+  display: block;
+}
+
+.financial-intro-description {
+  color: #536575;
+
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  line-height: 1.9;
+
+  margin-bottom: 32px;
+}
+
+/* FEATURE LIST */
+
+.financial-intro-features {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.intro-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.intro-feature-icon {
+  width: 50px;
+  height: 50px;
+
+  min-width: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background: #E3F0E9;
+  color: #087F5B;
+}
+
+.intro-feature h3 {
+  margin: 2px 0 7px;
+
+  color: #102C46;
+
+  font-family: 'Manrope', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.intro-feature p {
+  margin: 0;
+
+  color: #647381;
+
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* DISCOVER BUTTON */
+
+.financial-intro-link {
+  margin-top: 35px;
+}
+
+/* ==========================================
+   RIGHT IMAGE
+========================================== */
+
+.financial-intro-visual {
+  position: relative;
+  padding: 0 15px 15px 0;
+}
+
+.financial-intro-image {
+  position: relative;
+
+  height: 570px;
+  width: 100%;
+
+  overflow: hidden;
+  border-radius: 24px;
+
+  background: #DCE5E2;
+}
+
+.financial-intro-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.7s ease;
+}
+
+.financial-intro-image:hover img {
+  transform: scale(1.04);
+}
+
+.financial-image-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to top,
+    rgba(16, 44, 70, 0.78),
+    transparent 48%
+  );
+}
+
+/* FLOATING IMAGE CAPTION */
+
+.financial-image-caption {
+  position: absolute;
+  bottom: 28px;
+  left: 25px;
+  right: 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  padding: 20px;
+
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+
+  box-shadow: 0 10px 35px rgba(16, 44, 70, 0.12);
+}
+
+.image-caption-icon {
+  width: 46px;
+  height: 46px;
+
+  min-width: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #E3F0E9;
+  color: #087F5B;
+
+  border-radius: 12px;
+}
+
+.financial-image-caption strong {
+  display: block;
+
+  color: #102C46;
+
+  font-family: 'Manrope', sans-serif;
+  font-size: 15px;
+}
+
+.financial-image-caption p {
+  margin-top: 5px;
+  margin-bottom: 0;
+
+  color: #647381;
+  font-size: 12px;
+}
+
+/* DECORATIVE ELEMENT */
+
+.financial-image-decoration {
+  position: absolute;
+
+  width: 130px;
+  height: 130px;
+
+  bottom: -5px;
+  right: 0;
+
+  border-right: 3px solid #D4AF6A;
+  border-bottom: 3px solid #D4AF6A;
+
+  border-radius: 0 0 20px 0;
+
+  z-index: -1;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+
+  .financial-intro {
+    padding: 85px 0;
+  }
+
+  .financial-intro-grid {
+    gap: 45px;
+  }
+
+  .financial-intro-image {
+    height: 490px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .financial-intro {
+    padding: 75px 0;
+  }
+
+  .financial-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .financial-intro-content {
+    max-width: 100%;
+  }
+
+  .financial-intro-content h2 {
+    font-size: 36px;
+  }
+
+  .financial-intro-description {
+    font-size: 14px;
+  }
+
+  .financial-intro-image {
+    height: 440px;
+  }
+
+}
+
+@media (max-width: 420px) {
+
+  .financial-intro-content h2 {
+    font-size: 32px;
+  }
+
+  .financial-intro-image {
+    height: 370px;
+  }
+
+  .financial-image-caption {
+    left: 14px;
+    right: 14px;
+    bottom: 14px;
+    padding: 15px;
+  }
+
+}
+
+/* ================= FINGROW STATISTICS BANNER ================= */
+
+.stats-banner {
+  position: relative;
+  padding: 75px 0 80px;
+  background: #102C46;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.stats-banner::before {
+  content: "";
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  top: -220px;
+  right: -80px;
+  border-radius: 50%;
+  background: rgba(212, 175, 106, 0.10);
+  filter: blur(2px);
+  z-index: -1;
+}
+
+.stats-banner::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  bottom: -220px;
+  left: -80px;
+  border-radius: 50%;
+  background: rgba(8, 127, 91, 0.18);
+  z-index: -1;
+}
+
+.stats-banner-container {
+  position: relative;
+  z-index: 1;
+}
+
+.stats-heading {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.stats-heading span {
+  display: inline-block;
+  color: #D4AF6A;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 12px;
+}
+
+.stats-heading h2 {
+  color: #FFFFFF;
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.8px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  align-items: center;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 12px 15px;
+  position: relative;
+}
+
+.stat-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 15%;
+  height: 70%;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.20);
+}
+
+.stat-item h3 {
+  color: #D4AF6A;
+  font-size: clamp(30px, 3.5vw, 43px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 12px;
+  letter-spacing: -1px;
+}
+
+.stat-item p {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 35px;
+  }
+
+  .stat-item:nth-child(3)::after {
+    display: none;
+  }
+
+  .stat-item:nth-child(4)::after {
+    display: block;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .stats-banner {
+    padding: 55px 0;
+  }
+
+  .stats-heading {
+    margin-bottom: 35px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 30px;
+  }
+
+  .stat-item {
+    padding: 10px 8px;
+  }
+
+  .stat-item:nth-child(2n)::after {
+    display: none;
+  }
+
+  .stat-item:nth-child(3)::after {
+    display: block;
+  }
+
+  .stat-item h3 {
+    font-size: 32px;
+  }
+
+  .stat-item p {
+    font-size: 12px;
+  }
+
+  .stat-item:last-child {
+    grid-column: 1 / -1;
+  }
+}
+/* ================= BUSINESS ASSOCIATES ================= */
+
+.associates-section {
+  padding: 100px 0 95px;
+  background: #F4F7F6;
+  overflow: hidden;
+}
+
+.associates-heading {
+  max-width: 750px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.associates-heading h2 {
+  margin: 18px 0;
+  color: #102C46;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 750;
+  line-height: 1.18;
+  letter-spacing: -1.5px;
+}
+
+.associates-heading h2 span {
+  color: #087F5B;
+}
+
+.associates-heading p {
+  max-width: 610px;
+  margin: 0 auto;
+  color: #536575;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ================= MARQUEE ================= */
+
+.associates-marquee {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  padding: 15px 0 25px;
+
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+}
+
+.associates-track {
+  display: flex;
+  width: max-content;
+  animation: associates-scroll 25s linear infinite;
+}
+
+.associates-group {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.associate-card {
+  width: 220px;
+  min-height: 160px;
+  flex-shrink: 0;
+  margin-right: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+  background: #FFFFFF;
+  border: 1px solid #DCE5E2;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(16, 44, 70, 0.05);
+}
+
+.associate-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  color: #087F5B;
+  background: rgba(8, 127, 91, 0.08);
+}
+
+.associate-card h3 {
+  margin: 0;
+  color: #102C46;
+  font-size: 15px;
+  font-weight: 650;
+  text-align: center;
+}
+
+/* Right-to-left infinite movement */
+
+@keyframes associates-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause when user hovers */
+
+.associates-marquee:hover .associates-track {
+  animation-play-state: paused;
+}
+
+/* CTA */
+
+.associates-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+/* Respect reduced motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .associates-track {
+    animation: none;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .associates-section {
+    padding: 65px 0;
+  }
+
+  .associates-heading {
+    margin-bottom: 30px;
+  }
+
+  .associates-heading h2 {
+    font-size: 32px;
+  }
+
+  .associates-heading p {
+    font-size: 14px;
+  }
+
+  .associate-card {
+    width: 165px;
+    min-height: 135px;
+    margin-right: 14px;
+    border-radius: 15px;
+  }
+
+  .associate-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .associate-card h3 {
+    font-size: 13px;
+  }
+
+  .associates-track {
+    animation-duration: 20s;
+  }
+
+  .associates-footer {
+    padding: 0 20px;
+  }
+}
