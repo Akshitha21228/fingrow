@@ -1,7 +1,8 @@
 
-/* ================================
-   Developer credit
-   ================================ */
+/* =================================
+   DEVELOPER CREDIT
+================================= */
+
 .developer-credit {
   display: flex;
   align-items: center;
@@ -56,9 +57,11 @@
   }
 }
 
-/* ================================
-   Brand logo (Header + Footer)
-   ================================ */
+
+/* =================================
+   BRAND LOGO
+================================= */
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -80,13 +83,11 @@
   background: transparent !important;
 }
 
-/* Footer logo */
 .brand-light .brand-logo {
   height: 46px !important;
   max-height: 46px !important;
 }
 
-/* Mobile logo */
 @media (max-width: 600px) {
   .brand {
     height: 40px;
@@ -105,16 +106,17 @@
   }
 }
 
-/* ================================
-   Header / Navbar
-   ================================ */
-.header,
-.site-header,
-.navbar {
+
+/* =================================
+   HEADER / NAVBAR
+================================= */
+
+.header {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
+  width: 100%;
   height: 72px;
   background: #ffffff;
   z-index: 1000;
@@ -123,21 +125,193 @@
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
 }
 
-.header .container,
-.site-header .container,
-.navbar .container {
+.header .nav-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
   width: 100%;
   max-width: 1280px;
+  height: 100%;
   margin: 0 auto;
   padding: 0 24px;
+  box-sizing: border-box;
 }
 
-/* ================================
-   Hero section — clears fixed header
-   ================================ */
+
+/* =================================
+   DESKTOP NAVIGATION
+================================= */
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.desktop-nav > a,
+.desktop-nav > .nav-dropdown > .dropdown-trigger {
+  color: #102C46;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+.desktop-nav > a:hover,
+.desktop-nav > a.active {
+  color: #087F5B;
+}
+
+.nav-dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 72px;
+}
+
+.dropdown-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 12px 0;
+  background: transparent;
+  border: none;
+  color: #102C46;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+.dropdown-trigger:hover,
+.dropdown-trigger.active {
+  color: #087F5B;
+}
+
+.dropdown-arrow {
+  font-size: 17px;
+  transition: transform 0.25s ease;
+}
+
+.dropdown-trigger[aria-expanded="true"] .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+
+/* =================================
+   ABOUT US DROPDOWN
+================================= */
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: -14px;
+  min-width: 210px;
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid #DCE5E2;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(16, 44, 70, 0.15);
+  display: none;
+  flex-direction: column;
+  gap: 3px;
+  z-index: 1100;
+}
+
+.dropdown-menu.show {
+  display: flex;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 12px 14px;
+  color: #102C46;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 8px;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.dropdown-menu a:hover {
+  background: #F0F6F3;
+  color: #087F5B;
+}
+
+
+/* =================================
+   HEADER CTA
+================================= */
+
+.header-cta {
+  flex-shrink: 0;
+}
+
+
+/* =================================
+   MOBILE NAVIGATION - DEFAULT
+================================= */
+
+.mobile-nav,
+.menu-toggle {
+  display: none;
+}
+
+.mobile-about-dropdown {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-about-dropdown > button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  background: transparent;
+  border: none;
+  color: #102C46;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mobile-about-dropdown > button[aria-expanded="true"] .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.mobile-submenu {
+  display: flex;
+  flex-direction: column;
+  padding-left: 16px;
+  border-left: 2px solid #D4AF6A;
+  margin: 5px 0 12px;
+}
+
+.mobile-submenu a {
+  display: block;
+  padding: 10px 0;
+  color: #536575;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.mobile-submenu a:hover {
+  color: #087F5B;
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
 .hero {
   position: relative;
   padding-top: 72px;
@@ -187,14 +361,118 @@
   gap: 14px;
 }
 
-/* Mobile adjustments */
+
+/* =================================
+   RESPONSIVE NAVIGATION
+================================= */
+
 @media (max-width: 768px) {
-  .header,
-  .site-header,
-  .navbar {
+
+  .header {
     height: 64px;
   }
 
+  .header .nav-inner {
+    height: 64px;
+    padding: 0 20px;
+  }
+
+  /* Hide desktop navigation and CTA */
+  .desktop-nav,
+  .header-cta {
+    display: none !important;
+  }
+
+  /* Show hamburger */
+  .menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: #102C46;
+    cursor: pointer;
+    padding: 8px;
+  }
+
+  /* Mobile navigation panel */
+  .mobile-nav {
+    position: absolute;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 16px 24px 24px;
+    background: #ffffff;
+    border-top: 1px solid #DCE5E2;
+    box-shadow: 0 12px 24px rgba(16, 44, 70, 0.1);
+    gap: 5px;
+    box-sizing: border-box;
+    z-index: 1001;
+  }
+
+  .mobile-nav > a {
+    display: block;
+    padding: 12px 0;
+    color: #102C46;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  .mobile-nav > a:hover {
+    color: #087F5B;
+  }
+
+  /* Mobile About dropdown */
+  .mobile-about-dropdown {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .mobile-about-dropdown > button {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    color: #102C46;
+    background: transparent;
+    border: none;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .mobile-submenu {
+    display: flex;
+    flex-direction: column;
+    margin: 0 0 8px 5px;
+    padding-left: 16px;
+    border-left: 2px solid #D4AF6A;
+  }
+
+  .mobile-submenu a {
+    display: block;
+    padding: 10px 0;
+    color: #536575;
+    text-decoration: none;
+    font-size: 14px;
+  }
+
+  .mobile-submenu a:hover {
+    color: #087F5B;
+  }
+
+  .mobile-nav .button,
+  .mobile-nav a.button {
+    align-self: flex-start;
+    margin-top: 10px;
+  }
+
+  /* Hero responsive */
   .hero {
     padding-top: 64px;
   }
@@ -206,5 +484,58 @@
   .hero h1,
   .hero-title {
     font-size: clamp(1.75rem, 7vw, 2.4rem);
+  }
+}
+
+
+/* =================================
+   SMALL MOBILE SCREENS
+================================= */
+
+@media (max-width: 600px) {
+  .developer-credit {
+    gap: 6px;
+    padding: 16px 12px 20px;
+    font-size: 12px;
+  }
+
+  .developer-separator {
+    display: none;
+  }
+
+  .developer-credit a:last-child {
+    flex-basis: 100%;
+  }
+
+  .brand {
+    height: 40px;
+  }
+
+  .brand .brand-logo,
+  .brand-logo {
+    height: 40px !important;
+    max-height: 40px !important;
+    max-width: 120px !important;
+  }
+
+  .brand-light .brand-logo {
+    height: 38px !important;
+    max-height: 38px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .header .nav-inner {
+    padding: 0 14px;
+  }
+
+  .brand .brand-logo,
+  .brand-logo {
+    max-width: 105px !important;
+  }
+
+  .mobile-nav {
+    padding-left: 18px;
+    padding-right: 18px;
   }
 }

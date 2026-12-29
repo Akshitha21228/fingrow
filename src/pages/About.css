@@ -301,3 +301,382 @@
     padding: 28px;
   }
 }
+
+/* =========================================
+   LEADERSHIP PAGE
+========================================= */
+
+.leadership-page {
+  padding-top: 72px;
+  background: #F4F7F6;
+}
+
+/* Leadership Hero */
+
+.leadership-hero {
+  position: relative;
+  padding: 105px 0 100px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(8, 127, 91, 0.20),
+      transparent 35%
+    ),
+    linear-gradient(120deg, #102C46 0%, #173D50 100%);
+}
+
+.leadership-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1280px;
+}
+
+.leadership-hero .eyebrow,
+.leadership-hero .eyebrow span {
+  color: #D4AF6A;
+}
+
+.leadership-hero h1 {
+  max-width: 800px;
+  margin: 20px 0;
+  color: #FFFFFF;
+  font-size: clamp(2.5rem, 5vw, 4.2rem);
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+}
+
+.leadership-hero h1 span {
+  display: block;
+  color: #D4AF6A;
+}
+
+.leadership-hero p {
+  max-width: 650px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+/* Section Heading */
+
+.leadership-section-heading {
+  max-width: 760px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.leadership-section-heading h2 {
+  margin: 16px 0;
+  color: #102C46;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.leadership-section-heading h2 span {
+  color: #087F5B;
+}
+
+.leadership-section-heading p {
+  color: #536575;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Profile Layout */
+
+.leadership-profile {
+  padding-top: 95px;
+  padding-bottom: 105px;
+}
+
+.leadership-profile-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: 75px;
+}
+
+/* Founder Image */
+
+.leadership-image-wrap {
+  position: relative;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.leadership-image-frame {
+  position: relative;
+  padding: 12px;
+  background: #FFFFFF;
+  border: 1px solid #DCE5E2;
+  border-radius: 18px;
+  box-shadow: 0 25px 65px rgba(16, 44, 70, 0.12);
+}
+
+.leadership-image-frame img {
+  display: block;
+  width: 100%;
+  height: 510px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 11px;
+}
+
+.leadership-image-caption {
+  position: relative;
+  width: calc(100% - 35px);
+  margin: -35px auto 0;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: #102C46;
+  border-bottom: 3px solid #D4AF6A;
+  border-radius: 10px;
+  z-index: 2;
+}
+
+.leadership-image-caption span {
+  color: #D4AF6A;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.leadership-image-caption strong {
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Founder Details */
+
+.leadership-details {
+  padding: 10px 0;
+}
+
+.leadership-intro-label {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: #087F5B;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.leadership-founder-name {
+  margin: 0;
+  color: #102C46;
+  font-size: clamp(2.1rem, 4vw, 3.4rem);
+  line-height: 1.12;
+  letter-spacing: -1.4px;
+  font-weight: 800;
+}
+
+.leadership-designation {
+  margin: 13px 0 25px;
+  color: #087F5B;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+/* Credentials */
+
+.leadership-credentials {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.leadership-credential {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 125px;
+  padding: 17px 13px;
+  background: #FFFFFF;
+  border: 1px solid #DCE5E2;
+  border-radius: 12px;
+}
+
+.leadership-credential-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  color: #087F5B;
+  background: #E6EFEB;
+  border-radius: 9px;
+}
+
+.leadership-credential strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #102C46;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.leadership-credential div > span {
+  display: block;
+  color: #71808A;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* Biography */
+
+.leadership-biography {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.leadership-biography p {
+  margin: 0;
+  color: #536575;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* Link */
+
+.leadership-about-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  padding-bottom: 7px;
+  color: #087F5B;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid #D4AF6A;
+  transition: gap 0.25s ease, color 0.25s ease;
+}
+
+.leadership-about-link:hover {
+  gap: 16px;
+  color: #102C46;
+}
+
+/* Leadership Philosophy */
+
+.leadership-philosophy {
+  padding: 85px 0;
+  text-align: center;
+  background: #102C46;
+}
+
+.leadership-philosophy .eyebrow,
+.leadership-philosophy .eyebrow span {
+  color: #D4AF6A;
+}
+
+.leadership-philosophy h2 {
+  max-width: 750px;
+  margin: 18px auto;
+  color: #FFFFFF;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.2;
+}
+
+.leadership-philosophy h2 span {
+  color: #D4AF6A;
+}
+
+.leadership-philosophy p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .leadership-profile-grid {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .leadership-image-wrap {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .leadership-details {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .leadership-page {
+    padding-top: 64px;
+  }
+
+  .leadership-hero {
+    padding: 75px 0 70px;
+  }
+
+  .leadership-hero h1 {
+    font-size: 2.35rem;
+    letter-spacing: -1px;
+  }
+
+  .leadership-hero p {
+    font-size: 15px;
+  }
+
+  .leadership-profile {
+    padding-top: 65px;
+    padding-bottom: 70px;
+  }
+
+  .leadership-section-heading {
+    margin-bottom: 40px;
+  }
+
+  .leadership-section-heading h2 {
+    font-size: 2rem;
+  }
+
+  .leadership-image-frame img {
+    height: 390px;
+  }
+
+  .leadership-founder-name {
+    font-size: 2.15rem;
+  }
+
+  .leadership-designation {
+    font-size: 16px;
+  }
+
+  .leadership-credentials {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .leadership-credential {
+    min-height: auto;
+    flex-direction: row;
+    align-items: center;
+    padding: 14px;
+  }
+
+  .leadership-philosophy {
+    padding: 65px 0;
+  }
+
+  .leadership-philosophy p {
+    font-size: 14px;
+  }
+}

@@ -756,7 +756,7 @@ const loans = [
     id: "personal",
     title: "Personal Loan",
     category: "PERSONAL FINANCE",
-    amount: "Up to ₹40 Cr",
+    amount: "Up to ₹5 Cr",
     rate: "9.99% p.a.",
     icon: UserRound,
     image: "https://starpowerzdigiloans.com/assets/imgs/product_details/banner_img_personalloan.png",
