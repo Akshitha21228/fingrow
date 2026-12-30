@@ -751,7 +751,7 @@ export function Footer() {
         on the applicable lender and product.
       </div>
 
-      <div className="container developer-credit">
+      {/* <div className="container developer-credit">
         <span>Designed & Developed by</span>
 
         <a
@@ -767,7 +767,7 @@ export function Footer() {
         <a href="tel:9959107995">
           9959107995
         </a>
-      </div>
+      </div> */}
     </footer>
   )
 }
