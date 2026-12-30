@@ -770,10 +770,10 @@ const loans = [
     ],
     eligibility: [
       "Indian nationality.",
-      "Age generally between 21 and 67 years.",
+      "Age generally between 18 and 60 years.",
       "Employment with a public-sector, private-sector or multinational company.",
-      "CIBIL score of 750 or above is generally preferred.",
-      "Monthly salary starting from ₹22,000, depending on the city.",
+      "CIBIL score of 650+ or above is generally preferred.",
+      "Monthly salary starting from ₹15,000, depending on the city.",
     ],
     documents: [
       "PAN card and Aadhaar card or other accepted KYC documents.",
