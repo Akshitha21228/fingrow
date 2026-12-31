@@ -1,6 +1,9 @@
 
-// import { Link } from 'react-router-dom'
-// import { ArrowRight } from 'lucide-react'
+// import {
+//   BriefcaseBusiness,
+//   Award,
+//   Target,
+// } from 'lucide-react'
 
 // import { Eyebrow, Reveal } from '../components/UI'
 
@@ -8,55 +11,224 @@
 
 // export default function Leadership() {
 //   return (
-//     <>
-//       <section className="about-hero">
-//         <div className="container">
-//           <Reveal>
-//             <Eyebrow>OUR LEADERSHIP</Eyebrow>
+//     <main className="leadership-page">
 
-//             <h1>The Leadership Behind Fingrow</h1>
+//       {/* LEADERSHIP HERO */}
+//       <section className="leadership-hero">
+//         <div className="container leadership-hero-content">
+//           <Reveal>
+//             <Eyebrow>FINGROW FINANCIAL SOLUTIONS</Eyebrow>
+
+//             <h1>
+//               Leadership with Vision.
+//               <span> Financial Solutions with Trust.</span>
+//             </h1>
 
 //             <p>
-//               Meet the leadership guiding Fingrow Financial Solutions.
+//               Dream • Grow • Achieve
 //             </p>
 //           </Reveal>
 //         </div>
 //       </section>
 
-//       <section className="about-founder" id="founder">
+//       {/* FOUNDER PROFILE */}
+//       <section className="leadership-profile section-padding">
+//         <div className="container">
+
+//           <Reveal>
+//             <div className="leadership-section-heading">
+//               <Eyebrow>MEET OUR FOUNDER</Eyebrow>
+
+//               <h2>
+//                 A Vision for Meaningful
+//                 <span> Financial Growth.</span>
+//               </h2>
+
+//               <p>
+//                 Leading Fingrow with experience, integrity,
+//                 dedication and a customer-first approach.
+//               </p>
+//             </div>
+//           </Reveal>
+
+//           <div className="leadership-profile-grid">
+
+//             {/* FOUNDER IMAGE */}
+//             <Reveal>
+//               <div className="leadership-image-wrap">
+//                 <div className="leadership-image-frame">
+//                   <img
+//                     src="/images/founder.jpg"
+//                     alt="G Jayachandra, Founder of Fingrow Financial Solutions"
+//                     loading="lazy"
+//                   />
+//                 </div>
+
+//                 <div className="leadership-image-caption">
+//                   <span>FOUNDER & LEADERSHIP</span>
+//                   <strong>Fingrow Financial Solutions</strong>
+//                 </div>
+//               </div>
+//             </Reveal>
+
+//             {/* FOUNDER DETAILS */}
+//             <Reveal delay={0.15}>
+//               <div className="leadership-details">
+
+//                 <span className="leadership-intro-label">
+//                   Fingrow Financial Solutions
+//                 </span>
+
+//                 <h3 className="leadership-founder-name">
+//                   G JAYACHANDRA
+//                 </h3>
+
+//                 <p className="leadership-designation">
+//                   Founder, Managing Director & CEO
+//                 </p>
+
+//                 <div className="leadership-credentials">
+
+//                   <div className="leadership-credential">
+//                     <span className="leadership-credential-icon">
+//                       <BriefcaseBusiness size={21} />
+//                     </span>
+
+//                     <div>
+//                       <strong>7 Years</strong>
+//                       <span>Professional Experience</span>
+//                     </div>
+//                   </div>
+
+//                   <div className="leadership-credential">
+//                     <span className="leadership-credential-icon">
+//                       <Award size={21} />
+//                     </span>
+
+//                     <div>
+//                       <strong>Leadership</strong>
+//                       <span>Leadership & Business Development</span>
+//                     </div>
+//                   </div>
+
+//                   <div className="leadership-credential">
+//                     <span className="leadership-credential-icon">
+//                       <Target size={21} />
+//                     </span>
+
+//                     <div>
+//                       <strong>Customer Trust</strong>
+//                       <span>Relationship Building</span>
+//                     </div>
+//                   </div>
+
+//                 </div>
+
+//                 {/* ABOUT OUR FOUNDER */}
+//                 <div className="leadership-biography">
+
+//                   <h3>About Our Founder</h3>
+
+//                   <p>
+//                     G Jayachandra, Founder and Managing Director of
+//                     Fingrow Financial Solutions, brings 7 years of
+//                     professional experience in the financial services
+//                     and banking sector.
+//                   </p>
+
+//                   <p>
+//                     Driven by a vision to make financial solutions more
+//                     accessible, transparent and convenient, he
+//                     established Fingrow with a commitment to helping
+//                     individuals and businesses explore the right
+//                     financial opportunities.
+//                   </p>
+
+//                   <p>
+//                     His leadership focuses on understanding customer
+//                     requirements, building strong relationships with
+//                     banking and NBFC partners, and delivering reliable
+//                     financial guidance.
+//                   </p>
+
+//                   {/* LEADERSHIP MISSION */}
+//                   <h3>Our Mission</h3>
+
+//                   <p>
+//                     To simplify financial opportunities and support
+//                     individuals and businesses in achieving their
+//                     financial goals.
+//                   </p>
+
+//                   {/* LEADERSHIP VISION */}
+//                   <h3>Our Vision</h3>
+
+//                   <p>
+//                     To build a dependable financial services
+//                     organization through strong partnerships,
+//                     customer satisfaction and sustainable growth.
+//                   </p>
+
+//                 </div>
+
+//               </div>
+//             </Reveal>
+
+//           </div>
+//         </div>
+//       </section>
+
+//       {/* LEADERSHIP PHILOSOPHY */}
+//       <section className="leadership-philosophy">
 //         <div className="container">
 //           <Reveal>
-//             <Eyebrow>MEET OUR FOUNDER</Eyebrow>
+//             <Eyebrow>OUR LEADERSHIP PHILOSOPHY</Eyebrow>
 
-//             <div className="about-two-column">
-//               <div className="founder-image">
-//                 <img
-//                   src="/images/founder.jpg"
-//                   alt="G Jayachandra"
-//                 />
-//               </div>
+//             <h2>
+//               Built on Trust.
+//               <span> Driven by Purpose.</span>
+//             </h2>
 
-//               <div className="founder-content">
-//                 <h2>G JAYACHANDRA</h2>
+//             <p>
+//               At Fingrow, we believe every customer has different
+//               financial needs and aspirations. Our approach is built
+//               around understanding those needs and providing dedicated
+//               support throughout the financial journey.
+//             </p>
 
-//                 <p>Managing Director and CEO</p>
+//             <p>
+//               With a strong focus on trust, transparency, professional
+//               service and long-term relationships, G Jayachandra
+//               continues to guide Fingrow towards becoming a trusted
+//               financial solutions partner.
+//             </p>
 
-//                 <p>7 years of experience</p>
+//             <p>
+//               <strong>FINGROW FINANCIAL SOLUTIONS</strong>
+//             </p>
 
-//                 <Link to="/about" className="text-link">
-//                   About Fingrow <ArrowRight size={15} />
-//                 </Link>
-//               </div>
-//             </div>
+//             <p>
+//               <em>Dream • Grow • Achieve</em>
+//             </p>
+
+//             <p>
+//               <strong>
+//                 Leadership with Vision. Financial Solutions with Trust.
+//               </strong>
+//             </p>
+
 //           </Reveal>
 //         </div>
 //       </section>
-//     </>
+
+//     </main>
 //   )
 // }
-
-import { Link } from 'react-router-dom'
-import { ArrowRight, BriefcaseBusiness, Award, Target } from 'lucide-react'
+import {
+  BriefcaseBusiness,
+  Award,
+  Target,
+} from 'lucide-react'
 
 import { Eyebrow, Reveal } from '../components/UI'
 
@@ -70,17 +242,15 @@ export default function Leadership() {
       <section className="leadership-hero">
         <div className="container leadership-hero-content">
           <Reveal>
-            <Eyebrow>OUR LEADERSHIP</Eyebrow>
+            <Eyebrow>FINGROW FINANCIAL SOLUTIONS</Eyebrow>
 
             <h1>
-              Leadership That Moves
-              <span> Financial Growth Forward.</span>
+              Leadership with Vision.
+              <span> Financial Solutions with Trust.</span>
             </h1>
 
             <p>
-              Meet the vision and leadership behind Fingrow Financial
-              Solutions, built around trust, thoughtful guidance and
-              a commitment to helping people move forward financially.
+              Dream • Grow • Achieve
             </p>
           </Reveal>
         </div>
@@ -100,8 +270,8 @@ export default function Leadership() {
               </h2>
 
               <p>
-                Guiding Fingrow with purpose, experience and a
-                customer-first approach.
+                Leading Fingrow with experience, integrity,
+                dedication and a customer-first approach.
               </p>
             </div>
           </Reveal>
@@ -111,6 +281,7 @@ export default function Leadership() {
             {/* FOUNDER IMAGE */}
             <Reveal>
               <div className="leadership-image-wrap">
+
                 <div className="leadership-image-frame">
                   <img
                     src="/images/founder.jpg"
@@ -121,8 +292,15 @@ export default function Leadership() {
 
                 <div className="leadership-image-caption">
                   <span>FOUNDER & LEADERSHIP</span>
+
                   <strong>Fingrow Financial Solutions</strong>
+
+                  {/* FOUNDER TAGLINE */}
+                  <p className="founder-tagline">
+                    DREAM <span>•</span> GROW <span>•</span> ACHIEVE
+                  </p>
                 </div>
+
               </div>
             </Reveal>
 
@@ -131,7 +309,7 @@ export default function Leadership() {
               <div className="leadership-details">
 
                 <span className="leadership-intro-label">
-                  FOUNDER & MANAGING LEADERSHIP
+                  Fingrow Financial Solutions
                 </span>
 
                 <h3 className="leadership-founder-name">
@@ -139,7 +317,7 @@ export default function Leadership() {
                 </h3>
 
                 <p className="leadership-designation">
-                  Managing Director and CEO
+                  Founder, Managing Director & CEO
                 </p>
 
                 <div className="leadership-credentials">
@@ -162,7 +340,7 @@ export default function Leadership() {
 
                     <div>
                       <strong>Leadership</strong>
-                      <span>Managing Director and CEO</span>
+                      <span>Leadership & Business Development</span>
                     </div>
                   </div>
 
@@ -172,55 +350,59 @@ export default function Leadership() {
                     </span>
 
                     <div>
-                      <strong>Customer First</strong>
-                      <span>Trust-led approach</span>
+                      <strong>Customer Trust</strong>
+                      <span>Relationship Building</span>
                     </div>
                   </div>
 
                 </div>
 
+                {/* ABOUT OUR FOUNDER */}
                 <div className="leadership-biography">
 
+                  <h3>About Our Founder</h3>
+
                   <p>
-                    Our journey is driven by the belief that the right
-                    financial guidance can help people and businesses
-                    move towards their goals with greater confidence.
-                    This belief shapes the vision and direction of
-                    Fingrow Financial Solutions.
+                    G Jayachandra, Founder and Managing Director of
+                    Fingrow Financial Solutions, brings 7 years of
+                    professional experience in the financial services
+                    and banking sector.
                   </p>
 
                   <p>
-                    With 7 years of professional experience, G Jayachandra
-                    brings a leadership approach focused on understanding
-                    customer requirements, building meaningful
-                    relationships and helping individuals and businesses
-                    explore financial opportunities that align with
-                    their goals.
+                    Driven by a vision to make financial solutions more
+                    accessible, transparent and convenient, he
+                    established Fingrow with a commitment to helping
+                    individuals and businesses explore the right
+                    financial opportunities.
                   </p>
 
                   <p>
-                    At Fingrow, the focus is on making the financial
-                    journey easier to understand through clear
-                    communication, dedicated guidance and a commitment
-                    to customer needs. Every financial requirement is
-                    different, and taking the time to understand those
-                    differences is an important part of the approach.
+                    His leadership focuses on understanding customer
+                    requirements, building strong relationships with
+                    banking and NBFC partners, and delivering reliable
+                    financial guidance.
                   </p>
 
+                  {/* LEADERSHIP MISSION */}
+                  <h3>Our Mission</h3>
+
                   <p>
-                    The vision is to build lasting relationships through
-                    trust, dedication and a customer-focused mindset,
-                    while guiding Fingrow towards becoming a dependable
-                    name for individuals and businesses exploring
-                    their financial options.
+                    To simplify financial opportunities and support
+                    individuals and businesses in achieving their
+                    financial goals.
+                  </p>
+
+                  {/* LEADERSHIP VISION */}
+                  <h3>Our Vision</h3>
+
+                  <p>
+                    To build a dependable financial services
+                    organization through strong partnerships,
+                    customer satisfaction and sustainable growth.
                   </p>
 
                 </div>
-
-                <Link to="/about" className="leadership-about-link">
-                  Discover Fingrow
-                  <ArrowRight size={17} />
-                </Link>
 
               </div>
             </Reveal>
@@ -241,13 +423,33 @@ export default function Leadership() {
             </h2>
 
             <p>
-              We believe meaningful financial relationships begin
-              with listening, understanding and transparency.
-              At Fingrow, leadership means keeping customer needs
-              at the centre of every interaction and creating an
-              environment where people can explore their next
-              financial step with greater clarity and confidence.
+              At Fingrow, we believe every customer has different
+              financial needs and aspirations. Our approach is built
+              around understanding those needs and providing dedicated
+              support throughout the financial journey.
             </p>
+
+            <p>
+              With a strong focus on trust, transparency, professional
+              service and long-term relationships, G Jayachandra
+              continues to guide Fingrow towards becoming a trusted
+              financial solutions partner.
+            </p>
+
+            <p>
+              <strong>FINGROW FINANCIAL SOLUTIONS</strong>
+            </p>
+
+            <p>
+              <em>Dream • Grow • Achieve</em>
+            </p>
+
+            <p>
+              <strong>
+                Leadership with Vision. Financial Solutions with Trust.
+              </strong>
+            </p>
+
           </Reveal>
         </div>
       </section>
