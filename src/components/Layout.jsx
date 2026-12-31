@@ -705,7 +705,7 @@ export function Footer() {
                 {config.email}
               </a>
             ) : (
-              <span>fingrowjkm2026@gmail.com</span>
+              <span>hr.careers@fingrowfinance.in</span>
             )}
           </div>
 

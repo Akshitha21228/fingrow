@@ -578,7 +578,7 @@ export default function Contact() {
                   {config.email ? (
                     <a href={'mailto:' + config.email}>{config.email}</a>
                   ) : (
-                    <p>fingrowjkm2026@gmail.com</p>
+                    <p>hr.careers@fingrowfinance.in</p>
                   )}
                 </div>
               </div>
